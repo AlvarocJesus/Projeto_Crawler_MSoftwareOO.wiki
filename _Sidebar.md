@@ -22,7 +22,7 @@
 * [Diagrama de Sequência | Pagar multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Pagar-multa)
 
 ***
-* [Diagrama de estado | Livro📚](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Livro)
+* [Diagrama de estado | User](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-User)
 * [Diagrama de estado | Aluno👨🏻‍🎓](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Aluno)
 * [Diagrama de estado | Bibliotecário👨‍💻](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Bibliotecário)
 * [Diagrama de estado | Empréstimo🤝](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C--Empréstimo)
