@@ -1,13 +1,13 @@
 * [Home🏠](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki)
 * [Diagrama de Casos de Uso📊](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Casos-de-Uso)
 ***
-* [UCS01 | Cadastro de livro 📖]()            
-* [UCS02 | Verificação dos dados do alunos👨🏻‍🎓]()                  
-* [UCS03 | Requisição de livros📚]()                      
-* [UCS04 | Devolução do livro📚]()                                   
-* [UCS05 | Verificação da expiração📋]()                    
-* [UCS06 | Renovação do aluguel do livro🧾]()  
-* [UCS07 | Pagar multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS07-%7C-Pagar-multa)
+* [UCS01 | Salvar_Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS01-%7C-Salvar_Url)            
+* [UCS02 | Resolvedor de DNS](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS02-%7C-Resolvedor-de-DNS)                  
+* [UCS03 | Obter dados da Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS03-%7C-Obter-dados-da-Url)                      
+* [UCS04 | Armazena HTML Extrair](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS04-%7C-Armazena-HTML-Extrair)                                   
+* [UCS05 | Extrator de Urls](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS05-%7C-Extrator-de-Urls)                    
+* [UCS06 | Filtrar Url🧾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS06-%7C-Filtrar-Url)  
+* [UCS07 | Unificar Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS07-%7C-Unificar-Url)
 
 ***
 * [Diagrama de Classe📈](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Classe)
