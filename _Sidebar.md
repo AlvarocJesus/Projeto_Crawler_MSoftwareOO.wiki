@@ -2,7 +2,7 @@
 * [Diagrama de Casos de Uso📊](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Casos-de-Uso)
 ***
 * [UCS01 | Salvar_Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS01-%7C-Salvar_Url)            
-* [UCS02 | Resolvedor de DNS](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS02-%7C-Resolvedor-de-DNS)                  
+* [UCS02 | Resolvedor de DNS🖇️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS02-%7C-Resolvedor-de-DNS)                  
 * [UCS03 | Obter dados da Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS03-%7C-Obter-dados-da-Url)                      
 * [UCS04 | Armazena HTML Extrair](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS04-%7C-Armazena-HTML-Extrair)                                   
 * [UCS05 | Extrator de Urls](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS05-%7C-Extrator-de-Urls)                    
