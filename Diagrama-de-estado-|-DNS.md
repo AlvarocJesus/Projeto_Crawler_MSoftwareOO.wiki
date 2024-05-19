@@ -1,0 +1,1 @@
+![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Estado%20DNS.png)
