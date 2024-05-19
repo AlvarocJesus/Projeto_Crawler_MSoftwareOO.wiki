@@ -1,5 +1,5 @@
 * [Home🏠](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki)
-* [Diagrama de Casos de Uso📊]()
+* [Diagrama de Casos de Uso📊](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Casos-de-Uso)
 ***
 * [UCS01 | Cadastro de livro 📖]()            
 * [UCS02 | Verificação dos dados do alunos👨🏻‍🎓]()                  
