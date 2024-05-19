@@ -8,5 +8,6 @@
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O extrator analisa a página.
+1. O extrator realiza uma cópia da página e a analisa.
 2. O extrator coleta todos os links válidos que encontrar.
+3. Ao coletar estes links o extrator os formata para facilitar operações futuras (Deixa todos os nomes em minusculo)
