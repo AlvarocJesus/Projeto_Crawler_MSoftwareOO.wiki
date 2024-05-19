@@ -23,7 +23,7 @@
 
 ***
 * [Diagrama de estado | User👤](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-User)
-* [Diagrama de estado | Aluno👨🏻‍🎓]()
+* [Diagrama de estado | Url🌐](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Url)
 * [Diagrama de estado | Bibliotecário👨‍💻]()
 * [Diagrama de estado | Empréstimo🤝]()
 * [Diagrama de estado | Pessoa&usuário🧑]()
