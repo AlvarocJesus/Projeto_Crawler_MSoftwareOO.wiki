@@ -10,6 +10,3 @@
 ## Fluxo Principal:
 1. O resolvedor de DNS recebe um URL. 
 2. O resolvedor determina e associa o nome do domínio ao seu endereço de IP.
-
-## Fluxo alternativo:
-2.1 O resolvedor determina e associa o nome do domínio porém ele é igual ao endereço de IP.
