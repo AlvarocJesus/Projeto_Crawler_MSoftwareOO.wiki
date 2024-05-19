@@ -1,23 +1,16 @@
 | | UCS04 - Armazena HTML Extrair |
 | ----- | ------- |
-| Atores | Aluno/Bibliotecário |
-| Sumário | O aluno devolve o livro e o bibliotecário confirma a devolução.|
-| Pré-Condições| O livro a ser devolvido está com o aluno.|
-|Pós-Condições | O bibliotecário tira a associação do livro ao aluno.|
+| Atores | Doc FPs |
+| Sumário | Verifica se o conteúdo do URL baixado foi de um URL que já havia sido armazenado, eliminando a duplicação em caso positivo.|
+| Pré-Condições| Foram-se obtidos dados de algum URL.|
+|Pós-Condições | Os dados serão eliminados ou armazenados dependendo dos mesmos estarem duplicados ou não.|
 |Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O Aluno entrega o livro a ser devolvido ao bibliotecário.
-2. O Bibliotecário verifica o estado do livro e se a devolução está dentro do prazo.
-3. O Bibliotecário aceita o livro.
-4. O Bibliotecário marca no sistema que o livro foi devolvido
-5. O sistema fala que o livro foi devolvido com sucesso
+1. Os dados são salvos em cache e analisados para averiguar se o conteúdo do URL já foi armazenado.
+2. Caso não seja duplicado, ele será salvo no armazenamento persistente.
 
-## Fluxo alternativo:
-2.1 O Bibliotecário vê que o livro foi devolvido fora do prazo, e cobra multas ao Aluno             
-2.2 O livro não pertence a biblioteca, sendo recusado sua devolução                  
-3.1 O Bibliotecário não aceita o livro pois ele está em péssimo estado.                          
-
-## Fluxo de exceção:
-4.1 O Bibliotecário esquece de marcar o livro como devolvido.                                     
+## Fluxo Alternativo:
+2.1 Os dados são duplicados.
+2.2 Os dados são deletados.
