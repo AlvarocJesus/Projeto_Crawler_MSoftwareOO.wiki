@@ -7,7 +7,7 @@
 * [UCS04 | Armazena HTML Extrair](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS04-%7C-Armazena-HTML-Extrair)                                   
 * [UCS05 | Extrator de Urls](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS05-%7C-Extrator-de-Urls)                    
 * [UCS06 | Filtrar Url🧾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS06-%7C-Filtrar-Url)  
-* [UCS07 | Unificar Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS07-%7C-Unificar-Url)
+* [UCS07 | Unificar Url🔗](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS07-%7C-Unificar-Url)
 
 ***
 * [Diagrama de Classe📈](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Classe)
