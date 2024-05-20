@@ -1,0 +1,1 @@
+![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Diagrama%20de%20implementa%C3%A7%C3%A3o%20e%20componentes.jpg)
