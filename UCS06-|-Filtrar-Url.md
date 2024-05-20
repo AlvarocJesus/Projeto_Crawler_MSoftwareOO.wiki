@@ -1,20 +1,13 @@
 | | UCS06 - Filtrar Url |
 | ----- | ------- |
-| Atores | Aluno |
-| Sumário | Renova o aluguel expandindo seu prazo de expiração.|
-| Pré-Condições| Já ter um livro alugado faltando um dia para sua devolução.|
-| Pós-Condições | Seu prazo de devolução é postergada.|
+| Atores | Robot Templates |
+| Sumário | O filtro de URL recebe o conjunto de links do extrator de links e seleciona os links desejados e descarta os links indesejados.|
+| Pré-Condições| receber a lista de links coletados pelo extrator de URL.|
+| Pós-Condições | Lista filtrada disponível para o URL .|
 |Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. Um dia antes de sua expiração, o Aluno notifica ao Bibliotecário que ele quer renovar o aluguel.               
-2. O Bibliotecário marca no sistema que o aluguel do livro foi renovado.                 
-3. O sistema notifica que a renovação ocorreu com sucesso.               
-
-## Fluxo alternativo:
-1.1.1 O Aluno quer renovar porém o aluguel já expirou.             
-1.1.2 O Bibliotecário renova o aluguel mediante a multa proporcional aos dias atrasados                           
-
-## Fluxo de exceção:
-3.1 O sistema não consegue renovar o livro               
+1. O filtro recebe o conjunto de Links do extrator
+2. O filtro aplica o filtro em cima dos links extraídos, selecionando apenas os links terminando em .png
+3. Os links selecionados são salvos na lista e o resto é descartado
