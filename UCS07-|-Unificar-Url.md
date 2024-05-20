@@ -8,7 +8,7 @@
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O URL De-Dup recebe a lista filtrada.
-2. O URL De-Dup executa cada link dentro da lista e salva no banco cada página que foi aberta.
+1. O unificador de URL recebe a lista filtrada.
+2. O unificador de URL executa cada link dentro da lista e salva no banco cada página que foi aberta.
 3. Caso uma página for aberta mais de uma vez, indicando uma repetição, esta instância é descartada.
 4. Ao finalizar a lista e descartar todas as duplicatas, a nova lista é enviada para a fronteira de URL.
