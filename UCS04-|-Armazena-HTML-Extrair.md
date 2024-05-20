@@ -12,5 +12,5 @@
 2. Caso não seja duplicado, ele será salvo no armazenamento persistente.
 
 ## Fluxo Alternativo:
-2.1 Os dados são duplicados.               
+2.1 São encontrados dados duplicados.               
 2.2 Os dados são deletados.
