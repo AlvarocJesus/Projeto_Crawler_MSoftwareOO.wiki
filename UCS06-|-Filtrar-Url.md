@@ -8,6 +8,6 @@
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O filtro recebe o conjunto de Links do extrator
+1. O filtro recebe o conjunto de Links do extrator e faz uma cópia da lista
 2. O filtro aplica o filtro em cima dos links extraídos, selecionando apenas os links terminando em .png
-3. Os links selecionados são salvos na lista e o resto é descartado
+3. Os links selecionados são salvos na nova lista e o resto é descartado
