@@ -1,7 +1,7 @@
 | | UCS04 - Armazena HTML Extrair |
 | ----- | ------- |
 | Atores | Doc FPs |
-| Sumário | Verifica se o conteúdo do URL baixado foi de um URL que já havia sido armazenado, eliminando a duplicação em caso positivo.|
+| Sumário | Verifica se o conteúdo do URL baixado foi de um URL que já havia sido armazenado, eliminando a duplicata em caso positivo.|
 | Pré-Condições| Foram-se obtidos dados de algum URL.|
 |Pós-Condições | Os dados serão eliminados ou armazenados dependendo dos mesmos estarem duplicados ou não.|
 |Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
