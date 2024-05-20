@@ -26,8 +26,6 @@
 * [Diagrama de estado | Url🌐](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Url)
 * [Diagrama de estado | Armazenamento📂](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Armazenamento)
 * [Diagrama de estado | DNS🖥](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-DNS)
-* [Diagrama de estado | Pessoa&usuário🧑]()
-* [Diagrama de estado | Multa💸]()
 
 ***
 * [Diagrama de Atividade | Empréstimo]()
