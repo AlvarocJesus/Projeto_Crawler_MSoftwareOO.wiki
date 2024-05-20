@@ -10,3 +10,6 @@
 ## Fluxo Principal:
 1. Acessa a URL pelo seu endereço IP.
 2. Baixa seus dados/arquivos.
+
+## Fluxo alternativo:
+2.1 Não existe dados/arquivos para baixar.
