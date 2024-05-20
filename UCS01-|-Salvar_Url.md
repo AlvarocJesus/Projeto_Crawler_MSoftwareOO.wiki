@@ -17,8 +17,8 @@
 2.1 O URL inicial não possui URLs indexados.                        
 2.2 O crawler para sua busca.
 
-3.1 O crawler não encontra URLs válidos.
+3.1 O crawler não encontra URLs válidos.        
 3.2 O crawler para sua busca.
 
-4.1 O crawler chega em uma página onde não possui mais URLs indexados.
+4.1 O crawler chega em uma página onde não possui mais URLs indexados.        
 4.2 O crawler salva o URL da pagina onde se encontra e para sua busca.
