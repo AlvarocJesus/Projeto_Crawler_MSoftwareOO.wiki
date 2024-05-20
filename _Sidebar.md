@@ -28,7 +28,7 @@
 * [Diagrama de estado | DNS🖥](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-DNS)
 
 ***
-* [Diagrama de Atividade | Empréstimo]()
+* [Diagrama de Atividade | User](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-User)
 * [Diagrama de Atividade | Multa]()
 * [Diagrama de Atividade | Cadastrar Livro]()
 * [Diagrama de Atividade | Renovar empréstimo]()
