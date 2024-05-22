@@ -16,7 +16,7 @@
 * [Diagrama de sequencia | Salvar Url💾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Salvar-Url)
 * [Diagrama de sequencia | Resolvedor de DNS⚒️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Resolvedor-de-DNS)
 * [Diagrama de Sequência | Obter dados da Url🖇️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Obter-dados-da-Url)
-* [Diagrama de Sequência | ]()
+* [Diagrama de Sequência | Armazena HTML Extrair🗃️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Armazena-HTML-Extrair)
 * [Diagrama de Sequência | ]()
 * [Diagrama de Sequência | ]()
 * [Diagrama de Sequência | ]()
