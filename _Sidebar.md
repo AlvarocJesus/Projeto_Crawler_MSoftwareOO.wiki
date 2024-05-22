@@ -15,11 +15,11 @@
 ***
 * [Diagrama de sequencia | Salvar Url💾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Salvar-Url)
 * [Diagrama de sequencia | Resolvedor de DNS⚒️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Resolvedor-de-DNS)
-* [Diagrama de Sequência | Empréstimo🧾]()
-* [Diagrama de Sequência | Devolução📋]()
-* [Diagrama de Sequência | Renovação📇]()
-* [Diagrama de Sequência | Verificar Expiração👍]()
-* [Diagrama de Sequência | Pagar multa💸]()
+* [Diagrama de Sequência | Obter dados da Url🖇️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Obter-dados-da-Url)
+* [Diagrama de Sequência | ]()
+* [Diagrama de Sequência | ]()
+* [Diagrama de Sequência | ]()
+* [Diagrama de Sequência | ]()
 
 ***
 * [Diagrama de estado | User👤](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-User)
@@ -28,7 +28,7 @@
 * [Diagrama de estado | DNS🖥](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-DNS)
 
 ***
-* [Diagrama de Atividade | User](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-User)
+* [Diagrama de Atividade | User]()
 * [Diagrama de Atividade | Multa]()
 * [Diagrama de Atividade | Cadastrar Livro]()
 * [Diagrama de Atividade | Renovar empréstimo]()
