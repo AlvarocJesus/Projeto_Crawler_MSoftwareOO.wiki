@@ -1,4 +1,4 @@
-| | UCS07 - Unificar Url |
+| | UCS05 - Unificar Url |
 | ----- | ------- |
 | Atores | URL set |
 | Sumário | São verificados a existência de itens duplicados na lista.|
