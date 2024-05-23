@@ -1,1 +1,0 @@
-![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Diagrama%20de%20sequencia%20Resolvedr%20dns.jpeg)
