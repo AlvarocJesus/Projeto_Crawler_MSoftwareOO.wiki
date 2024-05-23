@@ -1,4 +1,4 @@
-| | UCS04 - Armazena HTML Extrair |
+| | UCS03 - Armazena HTML Extrair |
 | ----- | ------- |
 | Atores | Doc FPs |
 | Sumário | Verifica se o conteúdo do URL baixado foi de um URL que já havia sido armazenado, eliminando a duplicata em caso positivo.|
