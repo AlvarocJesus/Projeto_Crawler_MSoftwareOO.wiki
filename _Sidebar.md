@@ -28,10 +28,10 @@
 * [Diagrama de estado | DNS🖥](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-DNS)
 
 ***
-* [Diagrama de Atividade | User]()
-* [Diagrama de Atividade | Multa]()
-* [Diagrama de Atividade | Cadastrar Livro]()
-* [Diagrama de Atividade | Renovar empréstimo]()
+* [Diagrama de Atividade | User](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-User)
+* [Diagrama de Atividade | DNS](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-DNS)
+* [Diagrama de Atividade | Armazenamento📂](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Armazenamento)
+* [Diagrama de Atividade | Url](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Url%5D)
 
 ***
 * [Diagrama de componente e diagrama de implementação](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-componente-e-diagrama-de-implementa%C3%A7%C3%A3o)
