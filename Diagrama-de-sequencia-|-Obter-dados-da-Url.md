@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Diagrama%20de%20sequencia%20obter%20dados%20da%20url.jpeg)
+![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Obter%20dados%20da%20URL.png)
