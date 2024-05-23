@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Casos%20de%20usoss.png)
+![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Diagram%20de%20caso%20de%20uso.jpeg)
