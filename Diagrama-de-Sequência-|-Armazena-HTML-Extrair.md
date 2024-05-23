@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/armazena%20HTML.drawio.png)
+![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Armazena%20HTML%20Extrair.png)
