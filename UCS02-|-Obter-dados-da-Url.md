@@ -1,4 +1,4 @@
-| | UCS03-Obter dados da Url |
+| | UCS02-Obter dados da Url |
 | ----- | ------- |
 | Atores | Internet |
 | Sumário | Baixa os dados/arquivos da página na URL.|
