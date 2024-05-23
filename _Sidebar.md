@@ -2,10 +2,10 @@
 * [Diagrama de Casos de Uso📊](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Casos-de-Uso)
 ***
 * [UCS01 | Salvar Url💾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS01-%7C-Salvar_Url)                            
-* [UCS02 | Obter dados da Url🖇️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS03-%7C-Obter-dados-da-Url)                      
-* [UCS03 | Armazena HTML Extrair🗃️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS04-%7C-Armazena-HTML-Extrair)                                                       
-* [UCS04 | Filtrar Url🧾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS06-%7C-Filtrar-Url)  
-* [UCS05 | Unificar Url🔗](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS07-%7C-Unificar-Url)
+* [UCS02 | Obter dados da Url🖇️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS02-%7C-Obter-dados-da-Url)                      
+* [UCS03 | Armazena HTML Extrair🗃️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS03-%7C-Armazena-HTML-Extrair)                                                       
+* [UCS04 | Filtrar Url🧾](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS04-%7C-Filtrar-Url)  
+* [UCS05 | Unificar Url🔗](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/UCS05-%7C-Unificar-Url)
 
 ***
 * [Diagrama de Classe📈](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Classe)
