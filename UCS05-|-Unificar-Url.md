@@ -1,7 +1,7 @@
 | | UCS05 - Unificar Url |
 | ----- | ------- |
 | Atores | URL set |
-| Sumário | São verificados a existência de itens duplicados na lista.|
+| Sumário | É verificado a existência de itens duplicados na lista.|
 | Pré-Condições| Receber uma lista filtrada do módulo Filtrar URL e possuir um banco de dados.|
 |Pós-Condições | Uma nova lista sem duplicatas é encaminhada a fronteira de URL.|
 |Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
