@@ -16,7 +16,7 @@
 * [Diagrama de Sequência | Obter dados da Url🖇️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Obter-dados-da-Url)
 * [Diagrama de Sequência | Armazena HTML Extrair🗃️](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Armazena-HTML-Extrair)
 * [Diagrama de Sequência | Unificar URL🤝](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Unificar-URL)
-* [Diagrama de Sequência | Filtrar URL 🚫](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Filtrar%20URL.png)
+* [Diagrama de Sequência | Filtrar URL 🚫](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Filtrar-URL)
 
 ***
 * [Diagrama de estado | User👤](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/wiki/Diagrama-de-estado-%7C-User)
