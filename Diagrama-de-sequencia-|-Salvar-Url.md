@@ -1,1 +1,1 @@
-![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Diagrama%20de%20sequencia.jpeg)
+![](https://github.com/AlvarocJesus/Projeto_Crawler_MSoftwareOO/blob/main/Salvar%20URL.png)
