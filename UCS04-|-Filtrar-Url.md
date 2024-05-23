@@ -1,4 +1,4 @@
-| | UCS06 - Filtrar Url |
+| | UCS04 - Filtrar Url |
 | ----- | ------- |
 | Atores | Robot Templates |
 | Sumário | O filtro de URL recebe o conjunto de links do extrator de links e seleciona os links desejados e descarta os links indesejados.|
